@@ -1,6 +1,6 @@
 # Madina NR
 
-> Carnisseria a Av. de Francesc Macià, 123, Vilanova i la Geltrú. Madina NR, amb atenció directa i telèfon de contacte.
+> Carnisseria a Av. de Francesc Macià, 123, , Vilanova i la Geltrú. Madina NR, amb atenció directa i telèfon de contacte.
 
 Carnisseria · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://madinanr.vilanovailageltru.info/) — default
-- [Español](https://madinanr.vilanovailageltru.info/es/)
-- [English](https://madinanr.vilanovailageltru.info/en/)
+- [Català](https://madina-nr.vilanovailageltru.info/) — default
+- [Español](https://madina-nr.vilanovailageltru.info/es/)
+- [English](https://madina-nr.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://madinanr.vilanovailageltru.info
-- Sitemap: https://madinanr.vilanovailageltru.info/sitemap.xml
+- Home: https://madina-nr.vilanovailageltru.info
+- Sitemap: https://madina-nr.vilanovailageltru.info/sitemap.xml

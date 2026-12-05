@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://madinanr.vilanovailageltru.info/sitemap.xml
+Sitemap: https://madina-nr.vilanovailageltru.info/sitemap.xml
